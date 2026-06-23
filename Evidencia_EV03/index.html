@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confipym | Dashboard</title>
+
+    <!-- Fuente -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <h2 class="logo">CONFIPYM</h2>
+        <img class="imagen" src="img/logo.png">
+        <button class="toggle-btn" onclick="toggleSidebar()">☰</button>
+
+        <nav class="menu">
+            <a href="index.html" class="active"><span>📊</span><span class="text">Dashboard</span></a>
+            <a href="#"><span>📦</span><span class="text">Inventario</span></a>
+            <a href="productos.html"><span>🧁</span><span class="text">Productos</span></a>
+            <a href="#"><span>🛒</span><span class="text">Ventas</span></a>
+            <a href="#"><span>💰</span><span class="text">Ingresos</span></a>
+            <a href="#"><span>🧾</span><span class="text">Gastos</span></a>
+            <a href="#"><span>📈</span><span class="text">Reportes</span></a>
+            <a href="#"><span>⚙️</span><span class="text">Configuración</span></a>
+        </nav>
+
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+
+    <header class="header">
+
+        <div class="header-left">
+            <h1>Dashboard</h1>
+            <p>Panel principal de Confipym</p>
+        </div>
+
+        <div class="header-right">
+            <button class="notification">
+                🔔
+            </button>
+            <div class="user">
+                <div class="avatar">
+                    KM
+                </div>
+                <div>
+                    <strong>Kevin Medina</strong>
+                    <p>Administrador</p>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+        <!-- CARDS -->
+        <section class="cards">
+
+            <div class="card">
+                <h3>Productos</h3>
+                <p>24</p>
+            </div>
+
+            <div class="card">
+                <h3>Ventas</h3>
+                <p>8</p>
+            </div>
+
+            <div class="card">
+                <h3>Ingresos</h3>
+                <p>$420.000</p>
+            </div>
+
+            <div class="card">
+                <h3>Stock Bajo</h3>
+                <p>3</p>
+            </div>
+
+        </section>
+
+        <!-- TABLA -->
+        <section class="table-section">
+
+            <h2>Últimos Productos</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Precio</th>
+                        <th>Stock</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Torta de Chocolate</td>
+                        <td>$25.000</td>
+                        <td>12</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cheesecake</td>
+                        <td>$30.000</td>
+                        <td>8</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

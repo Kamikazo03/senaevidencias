@@ -1,0 +1,160 @@
+/*==================================================
+    FORMULARIOS - CONFIPYM
+==================================================*/
+
+/* TARJETA */
+
+.form-card{
+    background:#FFFFFF;
+    border-radius:20px;
+    padding:40px;
+    margin-top:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    max-width:850px;
+}
+
+/* TÍTULO */
+
+.card-title{
+    margin-bottom:35px;
+}
+
+.card-title h2{
+    color:var(--text);
+    font-size:32px;
+    margin-bottom:8px;
+}
+
+.card-title p{
+    color:#777;
+    font-size:16px;
+}
+
+/* GRUPOS */
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:25px;
+}
+
+.form-group label{
+    margin-bottom:10px;
+    font-weight:600;
+    color:var(--text);
+}
+
+/* INPUTS */
+
+.form-group input,
+
+.form-group textarea,
+
+.form-group select{
+    width:100%;
+    padding:14px 18px;
+    border:1px solid #D9D9D9;
+    border-radius:12px;
+    background:#FFFFFF;
+    font-size:15px;
+    transition:.3s;
+    outline:none;
+    font-family:inherit;
+}
+
+/* EFECTO */
+
+.form-group input:focus,
+
+.form-group textarea:focus,
+
+.form-group select:focus{
+    border-color:var(--primary);
+    box-shadow:0 0 0 4px rgba(233,154,174,.20);
+}
+
+/* TEXTAREA */
+
+.form-group textarea{
+    resize:vertical;
+    min-height:120px;
+}
+
+/* DOS COLUMNAS */
+
+.form-row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+/* BOTONES */
+
+.buttons{
+    display:flex;
+    justify-content:flex-end;
+    gap:15px;
+    margin-top:35px;
+}
+
+/* BOTÓN PRINCIPAL */
+
+.btn-primary{
+    background:var(--primary);
+    color:white;
+    border:none;
+    padding:14px 26px;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-primary:hover{
+    transform:translateY(-2px);
+    opacity:.9;
+}
+
+/* BOTÓN SECUNDARIO */
+
+.btn-secondary{
+    background:white;
+    color:var(--primary);
+    border:2px solid var(--primary);
+    padding:14px 26px;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-secondary:hover{
+    background:var(--primary-light);
+    opacity:.9;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .form-card{
+        padding:25px;
+    }
+
+    .form-row{
+        grid-template-columns:1fr;
+    }
+
+    .buttons{
+        flex-direction:column;
+    }
+
+    .btn-primary,
+
+    .btn-secondary{
+        width:100%;
+    }
+
+}
